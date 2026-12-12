@@ -1645,3 +1645,57 @@ button {
     transition-duration: 0.001ms !important;
   }
 }
+
+/* ---------- пароль ---------- */
+.password-gate {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0, 0, 0, 0.9);
+}
+
+.password-box {
+  padding: 24px 32px;
+  border: 2px solid #ff4fa3;
+  background: #111;
+  color: #fff;
+  text-align: center;
+}
+
+.password-box h2 {
+  margin: 0 0 8px;
+}
+
+.password-box p {
+  margin: 0 0 12px;
+}
+
+.password-box form {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+}
+
+.password-box input[type="password"] {
+  width: 160px;
+  padding: 6px;
+  border: 1px solid #777;
+  background: #000;
+  color: #fff;
+}
+
+.password-box button {
+  padding: 6px 14px;
+  border: 1px solid #ff4fa3;
+  background: #000;
+  color: #fff;
+  cursor: pointer;
+}
+
+.password-error {
+  color: #ff6b6b;
+  margin-top: 8px;
+}
