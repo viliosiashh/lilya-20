@@ -37,11 +37,3 @@
 Самый простой способ — отправить архив `lilya-20.zip`: распакуйте его и откройте `index.html`.
 
 Если хочется ссылку в интернете, папку можно загрузить на GitHub Pages, Netlify Drop, Vercel или любой другой хостинг статики. Все пути относительные, дополнительная настройка не нужна.
-
-## Публичная ссылка (GitHub Pages)
-
-Сайт опубликован на GitHub Pages:
-
-- https://katagubanova8-web.github.io/lilya-20/
-
-Исходники: https://github.com/katagubanova8-web/lilya-20
