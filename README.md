@@ -38,14 +38,10 @@
 
 Если хочется ссылку в интернете, папку можно загрузить на GitHub Pages, Netlify Drop, Vercel или любой другой хостинг статики. Все пути относительные, дополнительная настройка не нужна.
 
-## Публичная ссылка (Netlify Drop)
+## Публичная ссылка (GitHub Pages)
 
-Текущая ссылка на сайт (анонимный деплой, живёт 1 час, защищён паролем `My-Drop-Site`):
+Сайт опубликован на GitHub Pages:
 
-- https://peaceful-gelato-098d77.netlify.app/
+- https://katagubanova8-web.github.io/lilya-20/
 
-Чтобы получить постоянную ссылку без пароля, откройте ссылку для claim:
-
-- https://app.netlify.com/drop/peaceful-gelato-098d77/claim
-
-Она откроет страницу Netlify; войдите через Google/GitHub или создайте аккаунт email — проект будет закреплён за вами.
+Исходники: https://github.com/katagubanova8-web/lilya-20
