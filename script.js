@@ -5,6 +5,25 @@
 (function () {
   "use strict";
 
+  /* ---------- пароль ---------- */
+
+  var passwordGate = document.getElementById("password-gate");
+  if (passwordGate) {
+    var passwordForm = document.getElementById("password-form");
+    var passwordInput = document.getElementById("password-input");
+    var passwordError = document.getElementById("password-error");
+    var PASSWORD = "My-Drop-Site";
+
+    passwordForm.addEventListener("submit", function (event) {
+      event.preventDefault();
+      if (passwordInput.value === PASSWORD) {
+        passwordGate.style.display = "none";
+      } else {
+        if (passwordError) passwordError.hidden = false;
+      }
+    });
+  }
+
   /* ---------- тосты ---------- */
 
   var toast = document.getElementById("toast");
